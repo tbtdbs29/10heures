@@ -1,0 +1,155 @@
+use_platforms,platforms,daily_time,styles,devices,listening_moments,listening_frequency,listening_slots,preferred_languages,follows_latest_releases,discovers_artists_regularly,discovers_styles_regularly,preferred_duration,preferred_lyrics,age_group,gender,professional_status,professional_sector
+1,spotify;youtube,0.5_1e,electronic;rock;classical,phone;computer,work;calm,daily,morning;evening;night,other,0,no_opinion,0,90_180e,neutral,18_25,male,student,no_opinion
+1,spotify;youtube,gt_4,pop,phone;computer,car;work;calm,daily,all_day,french;english,0,no_opinion,no_opinion,180_300e,neutral,18_25,male,student,no_opinion
+1,spotify;youtube,1_2e,pop,phone;computer,car;work;calm,weekly,evening;night,french;english,0,1,0,90_180e,without,18_25,male,student,other
+1,deezer;spotify;youtube,1_2e,electronic;rap;other;rock;classical,phone,car;work;calm,daily,all_day,french;english,0,1,1,90_180e,neutral,18_25,male,student,tertiary_sector
+1,spotify;youtube,1_2e,indie;pop;rock,phone;computer,work;calm,daily,noon;evening;night,french;english,1,0,1,90_180e,with,18_25,male,student,other
+1,spotify,1_2e,indie;pop;rap,phone;computer,car;work;calm;other,daily,morning;evening;night,other,0,1,0,90_180e,with,18_25,male,student,other
+1,spotify,1_2e,country;electronic;indie;jazz;pop;rap;other;rock;classical,phone;computer,car;sport;work;calm,daily,all_day,other,0,1,1,no_opinion,neutral,18_25,male,student,tertiary_sector
+1,youtube,0.5_1e,electronic;indie;pop;rock;other,phone,car;sport,weekly,morning;evening,french;english,0,0,0,90_180e,without,18_25,male,student,tertiary_sector
+1,spotify;youtube,2_4e,indie;jazz;pop;rock;classical,phone;computer,work;calm,daily,all_day,other,1,1,1,no_opinion,neutral,18_25,male,student,secondary_sector
+1,youtube,1_2e,other,computer,car;sport;calm;other,weekly,evening;night,other,0,0,no_opinion,180_300e,with,18_25,male,student,no_opinion
+1,deezer,1_2e,rock,phone;computer,car;work;calm,weekly,morning;evening,other,1,no_opinion,0,no_opinion,with,18_25,male,student,secondary_sector
+1,deezer;spotify,gt_4,indie;pop;rock,phone;computer,sport;work;calm,daily,all_day,french;english;other,0,1,0,180_300e,with,18_25,female,student,tertiary_sector
+1,spotify,2_4e,electronic;pop;rock;classical,phone;computer,car;work;calm,daily,morning;evening;night,french;english,0,1,0,180_300e,neutral,18_25,male,student,other
+1,deezer,1_2e,jazz;pop;other;rock,phone;computer,car;work;calm,daily,all_day,other,0,0,1,180_300e,neutral,18_25,non_binary,student,no_answer
+1,spotify,1_2e,pop;rock;classical,phone,car;sport,daily,morning;evening,french;english,0,0,1,90_180e,with,18_25,male,employee,tertiary_sector
+1,spotify,1_2e,electronic;pop;rock,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,0,180_300e,neutral,18_25,female,student,tertiary_sector
+1,spotify;youtube,gt_4,indie;rap;rnb,phone,car;calm,daily,evening;night,english,1,0,0,gt_300,with,18_25,female,unemployed,other
+1,deezer;youtube,1_2e,pop;rap;rock,phone;tablet,car;sport;work,daily,all_day,english;spanish,0,0,1,90_180e,with,18_25,female,student,tertiary_sector
+1,deezer;youtube,lte_30,jazz;other;rock,phone,sport;other,weekly,evening,french;english;spanish,1,0,0,180_300e,with,18_25,female,student,primary_sector
+1,apple music,1_2e,electronic;jazz;rap;rnb;rock,phone;computer,car;calm,daily,morning;night,french;english,1,1,1,180_300e,neutral,18_25,male,student,no_opinion
+1,soundcloud;spotify;youtube,0.5_1e,electronic;pop;rnb;rock;classical,phone;computer,car;calm;other,daily,all_day,english,0,1,1,180_300e,with,26_35,female,unemployed,tertiary_sector
+1,deezer;youtube,2_4e,country;electronic;jazz;pop;rap;other;rnb;rock,phone,car;sport;work;calm,daily,all_day,french;english,1,1,no_opinion,180_300e,neutral,18_25,male,student,tertiary_sector
+1,youtube,gt_4,electronic;indie;jazz;pop;rock,phone;computer,car;work;calm,daily,all_day,french;english,0,0,1,90_180e,neutral,18_25,male,student,no_opinion
+1,spotify;youtube,gt_4,electronic;indie;jazz;pop;rap;rnb;rock;classical,phone;computer,car;sport;work;calm,daily,all_day,english,1,0,1,90_180e,neutral,18_25,female,student,no_answer
+0,no_opinion,lte_30,electronic;indie;jazz;pop;rnb;rock;classical,phone,car;sport;work;calm,daily,all_day,english,0,1,1,no_opinion,neutral,gt_55,non_binary,employee,other
+1,spotify,1_2e,rap,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,1,90_180e,with,18_25,female,student,no_opinion
+1,spotify,1_2e,rap,phone,car;sport;work;calm,daily,all_day,french;english,1,1,1,90_180e,with,18_25,female,student,no_opinion
+1,deezer;youtube,1_2e,electronic;pop;rap;rock;other,phone;computer,car;sport;calm,daily,all_day,english,0,0,0,180_300e,with,18_25,male,employee,secondary_sector
+1,deezer;youtube,1_2e,rap;rock,phone,car;sport;work;calm,daily,all_day,french;english,1,0,0,180_300e,neutral,18_25,male,student,other
+1,spotify,gt_4,electronic;rap;rock,phone,car;sport;work,daily,all_day,other,1,1,1,90_180e,neutral,18_25,male,employee,secondary_sector
+1,deezer;youtube,1_2e,rap;other,phone,car,daily,all_day,french,1,1,0,90_180e,with,18_25,male,employee,secondary_sector
+1,spotify;youtube,1_2e,country;electronic;jazz;pop;rnb;rock,phone,car;sport;work;calm,daily,all_day,french;english,0,1,1,90_180e,with,18_25,male,student,tertiary_sector
+1,youtube,1_2e,electronic;indie;pop;rap;other;techno,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,1,90_180e,with,18_25,female,student,tertiary_sector
+1,spotify;youtube,1_2e,country;pop;rap;rnb,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,0,0,180_300e,with,18_25,male,student,primary_sector
+1,spotify,2_4e,rap,phone,sport;work;calm,daily,all_day,french,1,0,0,180_300e,with,18_25,male,student,tertiary_sector
+1,deezer;soundcloud;youtube,1_2e,electronic;pop;rap,phone;computer,car;calm,daily,morning;evening,french;english,1,0,0,180_300e,with,18_25,male,student,secondary_sector
+1,deezer;youtube,0.5_1e,rap;rock,phone,car;work,daily,morning;evening;night,english,0,1,1,90_180e,neutral,18_25,male,student,other
+1,spotify,2_4e,electronic;jazz;rap;other;rock,phone;computer,car;sport;work;calm,daily,all_day,french;english;spanish,0,1,1,90_180e,neutral,18_25,female,student,tertiary_sector
+1,apple music,1_2e,electronic;pop;rap;rnb;rock,phone;computer,car;work;calm,daily,all_day,french,1,0,1,180_300e,with,18_25,male,employee,secondary_sector
+1,spotify,1_2e,electronic;pop;rap;other;rnb;rock,phone;computer;other,car;sport;work;calm,daily,all_day,other,1,1,1,180_300e,with,18_25,male,employee,secondary_sector
+1,spotify,lte_30,electronic;pop;rap;other;classical,phone,car;calm,daily,all_day,other,1,1,0,180_300e,with,18_25,male,student,no_opinion
+1,spotify,1_2e,electronic;pop;rap;other;rnb;rock,phone;computer,car;sport;work;calm,daily,morning;noon;evening;night,french;english;spanish,1,1,1,180_300e,with,18_25,male,student,secondary_sector
+1,deezer;spotify,1_2e,pop;rap;rnb;rock,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,no_opinion,1,180_300e,with,18_25,male,student,tertiary_sector
+1,spotify;youtube,2_4e,jazz;pop;rock,phone;computer,car;sport;calm,weekly,morning;evening,english,0,0,0,90_180e,with,18_25,male,student,tertiary_sector
+1,spotify,1_2e,jazz;pop;rap,phone;computer,car;sport;work;calm,daily,all_day,other,0,0,1,90_180e,neutral,18_25,male,student,secondary_sector
+1,deezer,lte_30,pop;rap;rnb,phone,car;sport,daily,morning;evening,english,0,0,1,90_180e,with,18_25,female,student,tertiary_sector
+1,soundcloud;spotify;youtube,1_2e,pop;rap;rnb,phone;computer,car;sport;work;calm,daily,all_day,french,1,0,0,90_180e,with,18_25,male,student,tertiary_sector
+1,spotify,2_4e,indie;pop;rap;rnb;rock,phone;computer,car;sport;work;calm,daily,all_day,english,1,0,0,180_300e,with,18_25,female,student,other
+1,spotify;youtube,1_2e,electronic;rap,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,0,1,90_180e,neutral,lt_18,male,student,other
+1,deezer;youtube,0.5_1e,pop;rap,phone,car,daily,morning;evening,french;english,0,1,1,90_180e,with,18_25,female,student,tertiary_sector
+1,spotify;youtube,0.5_1e,electronic;pop;rap;other;rnb,phone,car;sport;calm,daily,morning;evening,french;english;spanish,no_opinion,0,1,90_180e,with,18_25,female,employee,primary_sector
+1,spotify;youtube,1_2e,pop;rap;rnb,phone;computer,car;sport;work,daily,morning;evening,french;english,1,0,1,90_180e,with,18_25,female,student,tertiary_sector
+1,apple music;spotify,1_2e,pop;rap;other,phone,car;work;calm,daily,morning;evening;night,french,1,1,1,180_300e,with,lt_18,male,student,secondary_sector
+1,spotify,1_2e,indie;jazz;pop;rap;other;rnb;rock;classical,phone,car;sport;work;calm,daily,all_day,other,1,no_opinion,1,90_180e,with,18_25,female,student,tertiary_sector
+1,deezer;youtube,1_2e,pop;rap;other;classical,phone;computer,car;sport;work;calm,daily,all_day,french;spanish,1,0,1,90_180e,with,18_25,male,employee,tertiary_sector
+1,soundcloud;spotify,1_2e,electronic;pop,phone,car;sport;work,daily,all_day,english,1,1,0,180_300e,without,18_25,female,student,tertiary_sector
+1,deezer;spotify;youtube,1_2e,pop;rap;rnb,phone,car;sport;work;calm,daily,all_day,french;spanish,1,0,0,180_300e,with,18_25,female,student,tertiary_sector
+1,spotify;youtube,lte_30,jazz;pop;rap,phone;computer,car;sport;work,weekly,evening,french,0,0,1,90_180e,with,18_25,female,student,no_opinion
+1,spotify;youtube,1_2e,electronic;jazz;pop;rnb;rock;classical,phone;other,car;sport;work;other,daily,morning;noon;evening,french;english;spanish;other,0,0,1,180_300e,with,46_55,female,employee,secondary_sector
+1,spotify,1_2e,electronic;jazz;pop;rap;other,phone;computer,car;sport;work;calm,daily,all_day,other,1,1,1,90_180e,with,18_25,male,student,other
+1,deezer,0.5_1e,pop,phone,car;sport;calm,daily,all_day,english;spanish,0,0,0,90_180e,with,18_25,female,student,other
+1,youtube,1_2e,rap;classical;other,phone;computer,car;sport;work;calm;other,daily,all_day,french;english;other,1,0,1,180_300e,with,18_25,male,student,secondary_sector
+1,apple music;deezer;youtube,1_2e,pop;rap;other,phone,car;sport;work;calm,daily,all_day,french;english;spanish,1,1,0,90_180e,with,18_25,female,student,tertiary_sector
+1,youtube,2_4e,electronic;pop;rnb;rock;classical,phone;computer,car;sport;work;calm;other,daily,all_day,french,0,0,0,180_300e,with,26_35,female,employee,tertiary_sector
+1,soundcloud;spotify;youtube,2_4e,electronic;rap;classical,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,0,0,90_180e,neutral,18_25,male,student,tertiary_sector
+1,spotify;youtube,1_2e,pop;rap,phone;computer,car;sport;work;calm,daily,morning;evening;night,french;english,1,0,0,90_180e,with,18_25,female,student,tertiary_sector
+1,spotify,0.5_1e,electronic;pop,phone,car;work,daily,morning;evening,other,1,1,0,lte_90,with,46_55,female,employee,secondary_sector
+1,spotify,0.5_1e,electronic;pop;rap,phone,car;sport;calm,weekly,all_day,french;english;spanish,1,1,1,90_180e,with,18_25,female,student,secondary_sector
+1,deezer;youtube,1_2e,electronic;jazz;pop;rap;rock;classical,phone,car;sport;work;calm,daily,morning;evening,french;english;spanish,1,1,1,90_180e,neutral,18_25,female,student,tertiary_sector
+1,spotify,1_2e,pop;rap;other,phone;computer,car;sport;work;calm,daily,all_day,french;english;spanish,1,0,1,90_180e,with,18_25,female,employee,tertiary_sector
+1,deezer;youtube,1_2e,other,phone,car;sport,daily,morning,french;english,1,0,1,90_180e,with,18_25,female,student,other
+1,spotify;youtube,1_2e,electronic;pop;rap,phone;computer,car;work;calm,daily,morning;night,french;english,0,0,0,90_180e,neutral,18_25,male,student,tertiary_sector
+1,youtube;amerigo,0.5_1e,pop;rap,phone,car,monthly,evening,french;english,1,0,0,90_180e,with,18_25,female,student,no_opinion
+1,deezer,lte_30,electronic;pop;rock,phone,car,weekly,morning,french;english,0,0,1,180_300e,neutral,lt_18,male,student,other
+1,apple music;soundcloud;youtube,1_2e,electronic;jazz;pop;rap;rock;classical,phone;computer,sport;work,daily,all_day,other,1,1,1,no_opinion,neutral,18_25,male,employee,other
+1,apple music;spotify,2_4e,electronic;pop;rap;rock;classical,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,1,180_300e,with,18_25,male,student,other
+1,apple music;spotify,2_4e,electronic;pop;rap;rock;classical,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,1,180_300e,with,18_25,male,student,other
+1,soundcloud;spotify;youtube,gt_4,electronic;indie;jazz;rap;rnb;rock;classical,phone;computer,car;work;calm;other,daily,all_day,french;english;spanish,1,1,1,180_300e,with,no_answer,no_answer,no_answer,no_answer
+1,spotify,2_4e,electronic;pop;rap;rock,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,1,180_300e,with,18_25,male,student,no_opinion
+1,deezer,1_2e,jazz;pop;rap;other;rnb;rock,phone;computer,car;sport;calm,daily,morning;night,french;english,0,0,1,90_180e,with,18_25,female,employee,tertiary_sector
+1,deezer;spotify,1_2e,pop;rap;rnb;rock,phone,car;sport;work;calm,daily,all_day,french;english;spanish,1,1,1,180_300e,with,18_25,male,student,no_opinion
+1,spotify,1_2e,pop;other;rnb,phone;computer,car;work;calm,daily,evening,english,1,0,0,90_180e,with,lt_18,female,student,no_opinion
+1,apple music;spotify;youtube,2_4e,electronic;indie;pop;rock,phone;tablet;other,car;sport;calm,daily,morning;evening;night,french;english,1,1,0,90_180e,neutral,18_25,female,employee,tertiary_sector
+1,spotify,2_4e,pop;rap;rnb,phone;other,car;sport;work;calm,daily,all_day,french;english,1,0,0,90_180e,with,18_25,female,student,secondary_sector
+1,soundcloud;spotify;youtube,gt_4,electronic;pop;rap;other;rnb,phone,car;work,daily,morning;noon;evening,french;english,1,1,1,90_180e,neutral,18_25,male,employee,secondary_sector
+1,spotify,gt_4,pop;rnb;rock,phone;tablet,car;sport;work;calm,daily,all_day,english,1,1,0,90_180e,with,18_25,female,student,tertiary_sector
+1,spotify;youtube,2_4e,electronic;indie;pop;rap;other;rock,phone,car;sport;calm,daily,morning;evening,english,1,1,0,90_180e,with,18_25,female,student,no_opinion
+1,spotify,2_4e,country;pop;rap;rnb;classical;house,phone,sport;work;calm,daily,all_day,french;english,1,1,0,90_180e,neutral,18_25,male,student,other
+1,deezer,2_4e,rap;rock;metal,phone,car;work;calm,daily,all_day,french;english,1,1,1,90_180e,with,18_25,male,employee,secondary_sector
+1,spotify,gt_4,rap,phone,car,daily,all_day,french,1,0,0,no_opinion,with,18_25,female,employee,tertiary_sector
+1,spotify;youtube,1_2e,electronic;jazz;pop;rap;other;rnb;rock;classical,phone,car;work;calm,daily,all_day,french;english,1,1,1,90_180e,neutral,18_25,female,student,tertiary_sector
+1,deezer;soundcloud;youtube,2_4e,electronic;pop;rap;other;rnb;rock,phone,car;sport;work;calm,daily,all_day,french;english;spanish,1,1,0,90_180e,with,18_25,male,student,tertiary_sector
+1,spotify;youtube,0.5_1e,electronic;pop;rap,phone,sport;work;calm;other,daily,all_day,french;english;spanish,1,1,1,180_300e,neutral,18_25,female,student,other
+1,spotify,0.5_1e,rap;rnb,phone;computer,car;sport;work,daily,morning;noon;night,french;english,1,0,0,90_180e,with,18_25,male,student,tertiary_sector
+1,youtube,1_2e,country;electronic;jazz;rock,phone,car;sport;work;calm,daily,morning;evening,other,0,1,1,no_opinion,neutral,18_25,female,student,no_opinion
+1,spotify;youtube,1_2e,pop;rap;rnb;classical,phone,car;sport;work;calm,daily,morning;evening,french;english,1,1,1,180_300e,neutral,18_25,male,student,other
+1,youtube,0.5_1e,jazz;pop;rap;other;rnb;rock;classical;other,phone,car;sport;calm,daily,evening,english,0,1,1,90_180e,neutral,18_25,male,unemployed,secondary_sector
+1,youtube,0.5_1e,pop;rap;rnb,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,0,1,180_300e,neutral,18_25,male,employee,other
+1,soundcloud;spotify;youtube,1_2e,jazz;rap;other;classical,phone;computer;other,sport;work;calm,daily,all_day,english,1,1,0,180_300e,with,18_25,male,employee,secondary_sector
+1,deezer;spotify,2_4e,electronic;pop;rap;rnb;rock;classical,phone;tablet,car;sport;work;calm,daily,all_day,french;english,1,1,1,90_180e,neutral,18_25,female,student,tertiary_sector
+1,spotify;youtube,1_2e,pop;rap;rock;classical,phone,car;work,daily,all_day,english,0,1,1,90_180e,neutral,18_25,male,employee,secondary_sector
+1,spotify,2_4e,electronic;rap;rnb;rock,phone,car;sport;work;calm,daily,all_day,other,1,no_opinion,0,180_300e,neutral,18_25,male,student,no_opinion
+1,spotify,1_2e,pop;rap,phone,car;sport;calm,daily,all_day,french,0,0,0,180_300e,with,18_25,male,employee,tertiary_sector
+1,soundcloud;spotify,2_4e,rap;other;metal,phone;computer,other,daily,all_day,other,1,1,1,no_opinion,with,no_answer,no_answer,no_answer,no_answer
+1,spotify,1_2e,rap,phone,car;work;calm,daily,all_day,french,0,0,0,90_180e,with,18_25,female,employee,tertiary_sector
+1,deezer;spotify;youtube,2_4e,electronic;pop;rap;rock;classical,phone;computer,car;sport;work;calm,daily,noon;evening,french;english,no_opinion,0,1,90_180e,with,18_25,female,employee,tertiary_sector
+1,spotify,1_2e,country;electronic;indie;jazz;pop;rock,phone,car;sport;work;calm,daily,evening,english,1,1,0,lte_90,with,46_55,male,employee,tertiary_sector
+1,deezer;spotify;youtube,0.5_1e,indie;pop,phone;computer;tablet,car;sport;work;calm,daily,all_day,english,1,0,0,90_180e,with,46_55,female,employee,tertiary_sector
+1,spotify,lte_30,pop;rock,phone,car;calm,weekly,morning;evening,french,0,1,0,90_180e,with,46_55,male,employee,tertiary_sector
+1,spotify;youtube,2_4e,electronic;rap;other,phone;computer,car;sport;work;calm,daily,noon;evening,french;english,1,1,0,180_300e,with,18_25,male,employee,secondary_sector
+1,apple music;spotify;youtube,0.5_1e,rap,phone,car;sport;work;calm,daily,all_day,french;english,1,0,0,90_180e,with,18_25,female,employee,tertiary_sector
+1,spotify,1_2e,indie;rock,phone,car;sport;work;calm,daily,morning;evening;night,english,no_opinion,0,0,180_300e,with,18_25,female,other,tertiary_sector
+1,apple music,2_4e,electronic;jazz;pop;rap;classical,phone,car;work;calm;other,daily,all_day,french;english,1,1,0,180_300e,with,18_25,male,employee,tertiary_sector
+1,soundcloud;spotify;youtube,1_2e,electronic;indie;jazz;pop;rap;other;rnb;rock,phone;computer,car;sport;work;calm,daily,all_day,french;english,1,1,0,180_300e,neutral,18_25,male,employee,tertiary_sector
+1,soundcloud;spotify,1_2e,rap;other;other,phone,car;sport;work,daily,all_day,french;english,1,1,1,180_300e,neutral,18_25,male,employee,primary_sector
+0,no_answer,lte_30,pop;rock,other,car;calm,daily,morning;evening,other,0,1,0,90_180e,with,46_55,female,employee,secondary_sector
+1,spotify;youtube,2_4e,jazz;rap,phone;computer,sport;calm,daily,evening,french,0,1,0,180_300e,with,18_25,male,unemployed,no_answer
+1,youtube,1_2e,classical,computer,calm,daily,night,english,no_opinion,1,0,180_300e,with,gt_55,female,other,other
+1,deezer;spotify;youtube,2_4e,jazz;other;rock;classical,phone;computer;tablet,car;calm,daily,all_day,french;english,1,1,0,180_300e,neutral,gt_55,female,other,no_opinion
+1,deezer,2_4e,indie;pop;rock,phone;computer,work;other,daily,all_day,french;english,1,1,0,90_180e,with,26_35,female,unemployed,tertiary_sector
+1,spotify,lte_30,pop;rap;other,phone,car;sport,weekly,all_day,french;english;spanish,1,0,1,90_180e,with,18_25,female,employee,tertiary_sector
+1,youtube,lte_30,electronic;pop;rap;other;rnb,phone;computer,car;sport;other,weekly,evening,other,0,1,1,90_180e,neutral,46_55,female,employee,tertiary_sector
+0,no_answer,lte_30,electronic;classical,other,car;work;calm,daily,morning;noon;evening,french;english,0,0,no_opinion,180_300e,neutral,46_55,male,employee,tertiary_sector
+1,youtube,0.5_1e,pop,phone;computer,work;other,daily,all_day,english,0,0,0,90_180e,with,lt_18,male,other,other
+1,spotify;youtube,2_4e,pop;rap,phone;computer;other,car;sport;calm;other,daily,all_day,french;english,1,0,0,no_opinion,with,lt_18,male,student,no_opinion
+1,soundcloud;spotify;youtube,2_4e,electronic;jazz;pop;rap;other,phone;computer;tablet;other,car;sport;work;calm,daily,all_day,french;english;other,1,1,0,180_300e,with,18_25,male,employee,tertiary_sector
+1,deezer,lte_30,country;pop;rock,phone,calm,weekly,all_day,french,0,0,0,gt_300,with,gt_55,female,other,tertiary_sector
+1,spotify;youtube,lte_30,country;pop;rock;classical,computer;other,car;calm,daily,evening,french;english,0,1,1,180_300e,with,gt_55,male,other,tertiary_sector
+1,spotify;youtube,0.5_1e,pop;rap;other;rnb;rock,phone,car;sport,daily,all_day,french;english;spanish,1,1,0,90_180e,with,18_25,female,student,other
+1,spotify,lte_30,pop;rock,phone,sport,weekly,all_day,english,0,0,0,90_180e,with,46_55,female,employee,tertiary_sector
+1,spotify,1_2e,indie;rap;other;rock;shatta,phone;computer,car;sport;other,daily,all_day,french;english,1,1,1,90_180e,with,lt_18,male,student,tertiary_sector
+1,spotify,0.5_1e,pop;rap,phone,car;sport;calm,daily,all_day,french;english;spanish,1,0,0,90_180e,with,18_25,female,student,secondary_sector
+1,spotify;youtube,2_4e,indie;jazz;pop;rap;rock;classical,phone;computer,car;sport;calm,daily,all_day,other,0,1,0,180_300e,neutral,26_35,male,employee,tertiary_sector
+1,deezer;spotify;radios libres,2_4e,electronic;indie;jazz;pop;rap;rock;classical,phone;computer,car;work;calm,daily,all_day,french;english;spanish;other,1,1,1,gt_300,with,36_45,female,employee,tertiary_sector
+1,spotify,0.5_1e,metal,phone,car;work;calm,daily,morning;evening;night,french;english,1,1,0,180_300e,with,26_35,female,employee,tertiary_sector
+1,spotify;youtube,2_4e,indie;jazz;rock,phone,car;sport;calm,daily,all_day,other,0,1,0,90_180e,without,26_35,female,employee,tertiary_sector
+1,deezer,lte_30,electronic;indie;rock,phone,car;sport;other,plusieurs fois par semaine,all_day,french;english,1,1,0,180_300e,with,46_55,male,employee,tertiary_sector
+1,deezer,1_2e,indie;rock,phone;computer,car;sport;work;other,daily,all_day,english,1,1,0,180_300e,with,18_25,female,student,tertiary_sector
+1,deezer;spotify;youtube,lte_30,rap;rock,phone,car;calm,daily,evening,french;english;spanish,1,1,1,90_180e,with,46_55,male,employee,secondary_sector
+1,youtube,lte_30,pop,phone,car,plusieurs fois par semaine,morning,french;english;spanish,0,0,1,90_180e,with,26_35,female,employee,tertiary_sector
+1,spotify;youtube,0.5_1e,electronic;indie;pop;rap;other;rock;classical,phone,car;sport;work;calm,plusieurs fois par semaine,all_day,french;english,0,0,1,90_180e,neutral,26_35,female,employee,tertiary_sector
+1,youtube,lte_30,pop;rap;rnb;rock,phone,car;sport;calm,daily,all_day,french,1,1,0,90_180e,with,46_55,female,unemployed,no_opinion
+1,spotify,gt_4,electronic;rock;metal,phone,work,plusieurs fois par semaine,all_day,english,0,1,0,gt_300,with,36_45,female,employee,tertiary_sector
+1,spotify;youtube,lte_30,pop;other;rock,phone,car;work,monthly,morning,french;english,0,0,0,no_opinion,with,gt_55,female,employee,tertiary_sector
+1,soundcloud;spotify;youtube,gt_4,electronic;pop;rap;rnb;rock,phone;other,car;work;calm,daily,all_day,french;english;spanish,1,1,1,90_180e,with,18_25,male,employee,tertiary_sector
+1,spotify,1_2e,electronic,phone,car;calm,daily,morning;evening,english,1,1,0,180_300e,without,46_55,male,employee,tertiary_sector
+1,deezer,1_2e,electronic;jazz;pop;rnb;classical,phone;tablet,car,daily,all_day,french;other,1,1,1,gt_300,neutral,gt_55,male,employee,tertiary_sector
+1,youtube,0.5_1e,country;rnb;rock;disco,computer,car;sport,daily,morning,french;english,0,0,0,180_300e,with,46_55,male,employee,tertiary_sector
+1,spotify;youtube,gt_4,electronic;pop;rap;other;rnb;rock,phone;computer,car;work;calm,daily,all_day,french;english;spanish,1,1,1,90_180e,with,26_35,female,employee,tertiary_sector
+1,spotify;youtube,1_2e,pop;rap;rnb;rock,phone,calm;other,daily,all_day,french;english,no_opinion,1,1,180_300e,no_opinion,18_25,female,employee,tertiary_sector
+1,deezer,1_2e,pop;rap;rnb;rock,phone,car;other,daily,morning;evening,french,0,1,0,90_180e,with,36_45,female,employee,secondary_sector
+0,no_answer,no_answer,electronic;indie;other;rock,phone,calm,monthly,evening,french;english,0,1,1,180_300e,with,18_25,male,student,secondary_sector
+1,spotify,0.5_1e,electronic;pop;rap;rock,phone,car;work;calm,daily,morning;evening,french;english,0,1,1,no_opinion,with,18_25,male,student,tertiary_sector
+1,spotify,lte_30,country;pop;rap;other;rnb;rock;classical;other,phone,car;sport;work;calm;other,plusieurs fois par semaine,morning,french;english,0,1,1,180_300e,with,46_55,female,employee,tertiary_sector
